@@ -1,0 +1,25 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9945FF"/>
+      <stop offset="1" stop-color="#14F195"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E8FFF6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+
+  <!-- chat bubble -->
+  <path d="M56 80c0-13.255 10.745-24 24-24h96c13.255 0 24 10.745 24 24v64c0 13.255-10.745 24-24 24h-52l-26 22c-3.5 3-9 .5-9-4v-18h-9c-13.255 0-24-10.745-24-24V80z"
+        fill="rgba(255,255,255,0.95)"/>
+
+  <!-- lightning bolt (Solana / payment) -->
+  <path d="M138 78 L102 132 H126 L118 178 L154 124 H130 Z"
+        fill="url(#bolt)"
+        stroke="#9945FF"
+        stroke-width="3"
+        stroke-linejoin="round"/>
+</svg>
