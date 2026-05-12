@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm typecheck *)",
+      "WebSearch",
+      "Bash(node -e \"const fs=require\\('fs'\\);const {Keypair}=require\\('@solana/web3.js'\\);const arr=JSON.parse\\(fs.readFileSync\\('./fee-payer.json','utf8'\\)\\);const kp=Keypair.fromSecretKey\\(Uint8Array.from\\(arr\\)\\);console.log\\(kp.publicKey.toBase58\\(\\)\\);\")",
+      "Bash(node -e \"const fs=require\\('fs'\\);const {Keypair}=require\\('@solana/web3.js'\\);const arr=JSON.parse\\(fs.readFileSync\\('../../fee-payer.json','utf8'\\)\\);const kp=Keypair.fromSecretKey\\(Uint8Array.from\\(arr\\)\\);console.log\\('FEE_PAYER_PUBKEY:',kp.publicKey.toBase58\\(\\)\\);\")",
+      "Bash(curl -s -X POST https://api.devnet.solana.com -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getBalance\",\"params\":[\"5CH4XcorbdKZLuZq9zxs6gaoYqM9bHwXLWtzQmYfgBtL\"]}')",
+      "Bash(curl -s -X POST https://api.devnet.solana.com -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"requestAirdrop\",\"params\":[\"5CH4XcorbdKZLuZq9zxs6gaoYqM9bHwXLWtzQmYfgBtL\",2000000000]}')",
+      "Bash(curl -s \"https://api.telegram.org/bot8769682179:AAHOCcmICP-WFZXbQLI7_TMu_6Cp9K76e-c/getMe\")",
+      "Bash(curl -s \"https://svdfcryjwestgcpaalct.supabase.co/rest/v1/daos?select=count\" -H \"apikey: sb_publishable_-AFYlj5cqaDaKSMaD2owCA_J464gDNv\" -H \"Accept: application/json\" -H \"Prefer: count=exact\" -I)",
+      "Bash(curl -s -X POST https://api.devnet.solana.com -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"getBalance\",\"params\":[\"DCtgBXTn1pFWpMSrFKNQubsiE49BpQS1UhGYLKF1AdS4\"]}')",
+      "Bash(curl -s -X POST https://api.devnet.solana.com -H \"Content-Type: application/json\" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"requestAirdrop\",\"params\":[\"DCtgBXTn1pFWpMSrFKNQubsiE49BpQS1UhGYLKF1AdS4\",1000000000]}')",
+      "Bash(find d:/paybot/node_modules/.pnpm/@sqds+multisig@2.1.4* -name \"programConfig*.d.ts\")",
+      "Bash(pnpm tsx *)",
+      "Bash(pnpm test:squads)",
+      "Bash(node -e ' *)",
+      "Bash(pnpm bootstrap *)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

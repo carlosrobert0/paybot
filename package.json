@@ -1,0 +1,28 @@
+{
+  "name": "paybot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DAO payroll via Telegram/WhatsApp on Solana — Squads multisig made mobile",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:telegram": "pnpm --filter @paybot/bot-telegram dev",
+    "dev:whatsapp": "pnpm --filter @paybot/bot-whatsapp dev",
+    "dev:landing": "pnpm --filter @paybot/landing dev",
+    "test:squads": "pnpm --filter @paybot/solana test:devnet",
+    "bootstrap": "tsx scripts/bootstrap-dao.ts",
+    "create-squad": "tsx scripts/create-squad.ts",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "dotenv": "^16.4.5"
+  },
+  "packageManager": "pnpm@9.12.3"
+}
